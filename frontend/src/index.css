@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Override dark mode preference */
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: light;
+  }
+  
+  body {
+    background-color: white !important;
+    color: black !important;
+  }
+}
+
+body {
+  background-color: white;
+  color: black;
+}
